@@ -1,124 +1,86 @@
-<img src="https://capsule-render.vercel.app/api?type=cylinder&height=260&color=0:0a0e27,50:1565c0,100:00e5ff&text=REEGAN.exe&fontColor=ffffff&fontSize=76&fontAlignY=42&stroke=00e5ff&strokeWidth=2&animation=blinking&desc=%F0%9F%8C%80%20Rasengan%20Engine%20%C2%B7%20Chidori%20Speed%20%C2%B7%20Sage%20Mode%20Code&descSize=20&descAlignY=68" width="100%" alt="REEGAN.exe banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f2937&height=200&section=header&text=Immanuvel%20Reegan%20A&fontColor=f9fafb&fontSize=44&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20B.Tech%20IT%20%C2%B7%20Class%20of%202026&descColor=ff9800&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Immanuvel Reegan A" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2000&pause=600&color=00E5FF&center=true&vCenter=true&repeat=true&width=860&height=50&lines=%24+whoami+%E2%86%92+Reegan%2C+full-stack+ninja;%24+sudo+activate+--mode+sage;%24+npm+run+rasengan+%E2%9A%A1;%24+git+commit+-m+%22Believe+it!%22;%24+echo+%22Hokage+loading...%22+%3E%3E+dreams.txt" alt="Terminal typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1200&color=FF9800&center=true&vCenter=true&repeat=true&width=720&height=40&lines=Building+reliable+full-stack+products;Seeking+SDE+internship+%7C+full-time+roles;Persistent+by+nature.+%22I+never+go+back+on+my+word.%22+%F0%9F%8D%A5" alt="Tagline" />
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/%E2%9A%A1_PORTFOLIO-launch-00e5ff?style=for-the-badge&labelColor=0a0e27)](https://my-portfolio-kappa-coral-12.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-connect-1565c0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e27)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
-[![GitHub](https://img.shields.io/badge/GITHUB-REEGAN444-7c4dff?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0e27)](https://github.com/REEGAN444)
+[![Portfolio](https://img.shields.io/badge/Portfolio-ff9800?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-kappa-coral-12.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/REEGAN444)
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e27,50:00e5ff,100:0a0e27&height=3&section=header" width="100%" alt="" />
+---
 
-## `> cat ninja.config.ts`
+## 👋 About
 
-```ts
-const reegan = {
-  name:     "Immanuvel Reegan A",
-  village:  "Karur, Tamil Nadu 🇮🇳",
-  academy:  "V.S.B. Engineering College — B.Tech IT (2026)",
-  rank:     "Genin → Chunin",
-  mission:  "SDE Internship / Full-Time Role",
-  targets:  ["Zoho", "Freshworks", "Chargebee"],
-  dream:    "Hokage of product engineering",
-  nindo:    "I never go back on my word! 🍥",
-} as const;
-```
+I'm a final-year **B.Tech Information Technology** student at **V.S.B. Engineering College, Karur**, building full-stack applications and AI-assisted tools. I'm looking for an **SDE internship or full-time role** at a product-focused company, where I can ship real features, learn from strong engineers and grow quickly.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e27,50:00e5ff,100:0a0e27&height=3&section=header" width="100%" alt="" />
+> 🍥 *Like any good shinobi, I believe in steady training over shortcuts.*
 
-## `> ls ./jutsu`
+---
+
+## 🛠️ Technical Skills
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=react,ts,js,vite,java,spring,python,fastapi,git,github,vercel&theme=dark&perline=11" alt="Skills" />
 
-<br/><br/>
+</div>
 
-| ⚡ Nature | 🧪 Techniques |
+| Area | Technologies |
 |:---|:---|
-| **Rasengan** · Frontend | ![React](https://img.shields.io/badge/React-0a0e27?style=for-the-badge&logo=react&logoColor=00e5ff) ![TypeScript](https://img.shields.io/badge/TypeScript-0a0e27?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Vite](https://img.shields.io/badge/Vite-0a0e27?style=for-the-badge&logo=vite&logoColor=a78bfa) |
-| **Chidori** · Backend | ![Java](https://img.shields.io/badge/Java-0a0e27?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![Spring](https://img.shields.io/badge/Spring_Boot-0a0e27?style=for-the-badge&logo=springboot&logoColor=6DB33F) ![FastAPI](https://img.shields.io/badge/FastAPI-0a0e27?style=for-the-badge&logo=fastapi&logoColor=009688) |
-| **Sage Mode** · Languages | ![Python](https://img.shields.io/badge/Python-0a0e27?style=for-the-badge&logo=python&logoColor=3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript-0a0e27?style=for-the-badge&logo=javascript&logoColor=F7DF1E) |
-| **Shadow Clone** · Tools | ![Git](https://img.shields.io/badge/Git-0a0e27?style=for-the-badge&logo=git&logoColor=F05032) ![GitHub](https://img.shields.io/badge/GitHub-0a0e27?style=for-the-badge&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-0a0e27?style=for-the-badge&logo=vercel&logoColor=white) |
+| **Frontend** | React, TypeScript, JavaScript, Vite |
+| **Backend** | Java, Spring Boot, Python, FastAPI |
+| **Tools & Platforms** | Git, GitHub, Vercel |
+| **Core CS** | Data Structures & Algorithms, Problem Solving |
 
-</div>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e27,50:00e5ff,100:0a0e27&height=3&section=header" width="100%" alt="" />
+## 🚀 Projects
 
-## `> git log --missions`
+| Project | Description |
+|:---|:---|
+| **SmartShelfX** | AI/ML project built during my Infosys Springboard 6.0 internship. |
+| **Inventory-as-a-Service** | Multi-tenant inventory platform: a single backend serving many shops. |
+| **AI Request Router** | Low-cost middleware that routes AI requests for Indian college labs (final-year project). |
+| **Portfolio Website** | Personal React portfolio. [View live →](https://my-portfolio-kappa-coral-12.vercel.app) |
 
-<details open>
-<summary><code>[S-RANK]</code> 🧠 <b>SmartShelfX</b></summary>
-<br/>
+---
 
-AI/ML project built during my **Infosys Springboard 6.0** internship (Oct–Dec 2025).
+## 💼 Experience
 
-</details>
+**AI/ML Intern: Infosys Springboard 6.0** · *Oct 2025 – Dec 2025*
+Built **SmartShelfX** as part of the internship program.
 
-<details open>
-<summary><code>[A-RANK]</code> 🏪 <b>Inventory-as-a-Service</b></summary>
-<br/>
+---
 
-Multi-tenant inventory platform: one backend, many shops.
+## 🎓 Education
 
-</details>
+**B.Tech, Information Technology**: V.S.B. Engineering College, Karur, Tamil Nadu · *Expected 2026*
 
-<details open>
-<summary><code>[A-RANK]</code> 🚦 <b>AI Request Router</b></summary>
-<br/>
+---
 
-Low-cost middleware that routes AI requests for Indian college labs. My final-year project.
+## 🎯 Currently
 
-</details>
+- Strengthening DSA and competitive programming
+- Completing the Cisco Networking Academy Ethical Hacker course
+- Building full-stack projects for my portfolio
+- Preparing for SDE roles at product companies
 
-<details open>
-<summary><code>[B-RANK]</code> 🎨 <b>Portfolio</b></summary>
-<br/>
+---
 
-Personal React portfolio, [live here](https://my-portfolio-kappa-coral-12.vercel.app).
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e27,50:00e5ff,100:0a0e27&height=3&section=header" width="100%" alt="" />
-
-## `> tail -f training.log`
+## 📫 Let's Connect
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2400&pause=500&color=7C4DFF&center=true&vCenter=true&width=800&height=30&lines=%5BINFO%5D+Solving+DSA+problems+%E2%86%92+leveling+up;%5BINFO%5D+Ethical+hacking+module+%E2%86%92+in+progress;%5BINFO%5D+Full-stack+builds+%E2%86%92+shipping;%5BWARN%5D+Ramen+level+critically+low+%F0%9F%8D%9C" alt="Training log" />
+I'm open to internships, full-time opportunities and collaboration.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Immanuvel_Reegan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-ff9800?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-kappa-coral-12.vercel.app)
 
 </div>
 
-<details>
-<summary><code>sudo unseal --forbidden-scroll</code></summary>
-<br/>
-
-```text
-┌────────────────────────────────────────────────────┐
-│  "I'm not gonna run away, I never go back on my    │
-│   word! That's my nindo: my ninja way!"            │
-│                                    — Naruto Uzumaki│
-└────────────────────────────────────────────────────┘
-```
-
-</details>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0e27,50:00e5ff,100:0a0e27&height=3&section=header" width="100%" alt="" />
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&italic=true&size=15&duration=3200&pause=1200&color=80D8FF&center=true&vCenter=true&width=860&height=30&lines=%22Hard+work+is+worthless+for+those+who+don't+believe+in+themselves.%22;%22If+you+don't+like+your+destiny%2C+don't+accept+it.%22;%22A+person+who+never+gives+up+is+a+true+ninja.%22" alt="Quotes" />
-
-### `> ping reegan`
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Immanuvel_Reegan-1565c0?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0e27)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00e5ff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0e27)](https://my-portfolio-kappa-coral-12.vercel.app)
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:1565c0,100:0a0e27&height=160&section=footer&text=Believe%20it!%20%E2%9A%A1&fontColor=ffffff&fontSize=32&fontAlignY=62&animation=fadeIn" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,100:0d1117&height=110&section=footer&text=Believe%20it.&fontColor=ff9800&fontSize=22&fontAlignY=65&animation=fadeIn" width="100%" alt="footer" />
