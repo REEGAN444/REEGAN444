@@ -1,35 +1,46 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Immanuvel%20Reegan%20A&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%20%E2%80%A2%20Aspiring%20Software%20Engineer&descSize=18&descAlignY=58" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=REEGAN&fontSize=90&fontColor=00d4ff&animation=twinkling&fontAlignY=38&desc=I%20ALONE%20LEVEL%20UP%20%E2%9A%94%EF%B8%8F&descSize=22&descColor=b388ff&descAlignY=62" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF6B9D&center=true&vCenter=true&width=640&lines=Hajimemashite!+I'm+Reegan+%F0%9F%8C%B8;B.Tech+IT+%E2%80%A2+Class+of+2026;Full-Stack+%C3%97+AI%2FML+Builder;Leveling+up+every+single+day+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2800&pause=700&color=00D4FF&center=true&vCenter=true&width=680&lines=%5BSYSTEM%5D+Player+detected...;Name%3A+Immanuvel+Reegan+A;Class%3A+Full-Stack+Developer+%F0%9F%A5%B7;Rank%3A+E+%E2%86%92+S+%28Leveling+in+progress%29;Quest%3A+Land+an+SDE+role+%F0%9F%8E%AF" alt="Typing SVG" />
 </a>
 
-<br/>
+<br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=REEGAN444&label=Visitors&color=ff6b9d&style=for-the-badge)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-kappa-coral-12.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
+![Visitors](https://komarev.com/ghpvc/?username=REEGAN444&label=HUNTERS+VISITED&color=7c3aed&style=for-the-badge)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ENTER_THE_GATE-00d4ff?style=for-the-badge&logo=vercel&logoColor=black)](https://my-portfolio-kappa-coral-12.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-SEND_PARTY_INVITE-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/immanuvel-reegan-a-76222831a)
 
 </div>
 
 ---
 
-## 🌸 Character Profile
+## 🗡️ HUNTER STATUS WINDOW
 
-```yaml
-Name:        Immanuvel Reegan A  (call me Reegan)
-Class:       Software Engineer (Apprentice Tier)
-Guild:       V.S.B. Engineering College, Karur
-Major:       B.Tech Information Technology  [Graduating 2026]
-Home Base:   Tamil Nadu, India 🇮🇳
-Main Quest:  Land an SDE role at a product company
-Side Quests: Full-stack apps, AI/ML, ethical hacking
-Power Source: Coffee + stubborn curiosity ☕
+```ini
+┌───────────────────────────────────────────┐
+│  [ STATUS ]                               │
+├───────────────────────────────────────────┤
+│  NAME     : Immanuvel Reegan A            │
+│  TITLE    : The Relentless Coder          │
+│  JOB      : Full-Stack Developer          │
+│  GUILD    : V.S.B. Engineering College    │
+│  MAJOR    : B.Tech IT  (Class of 2026)    │
+│  RANK     : E  ──►  S  (never stopping)   │
+├───────────────────────────────────────────┤
+│  STR (Backend)     : ████████░░  Java/Spring Boot  │
+│  AGI (Frontend)    : ████████░░  React/TypeScript  │
+│  INT (AI/ML)       : ███████░░░  Python/FastAPI    │
+│  VIT (Consistency) : █████████░  Daily grind       │
+│  SENSE (DSA)       : ███████░░░  Leveling up       │
+├───────────────────────────────────────────┤
+│  ACTIVE QUEST : Crack a product company   │
+│  REWARD       : SDE Role 💼               │
+└───────────────────────────────────────────┘
 ```
 
-## ⚔️ Skill Tree
+## ⚡ SKILLS & EQUIPMENT
 
 <div align="center">
 
@@ -45,59 +56,65 @@ Power Source: Coffee + stubborn curiosity ☕
 
 </div>
 
-## 🏯 Featured Quests
+## 🏰 DUNGEONS CLEARED
 
-| Quest | Description | Stack |
-|:------|:------------|:------|
-| 🌐 **InventoryAI Cloud** | Multi-tenant Inventory-as-a-Service platform with JWT auth and an ML service | `Spring Boot 3.5` `Java 21` `React` `TypeScript` `FastAPI` |
-| 🧠 **AI Request Router** | Low-cost middleware that routes requests between local and cloud AI models by complexity, cost and latency, built for Indian college labs | `Python` `Middleware` `LLMs` |
-| 📦 **SmartShelfX** | AI/ML project built during my Infosys Springboard 6.0 internship (Oct–Dec 2025) | `AI/ML` |
+| Dungeon | Rank | Loot | Stack |
+|:--------|:----:|:-----|:------|
+| 🌐 **InventoryAI Cloud** | **A** | Multi-tenant Inventory-as-a-Service platform with JWT auth, multi-tenancy and an ML service | `Spring Boot 3.5` `Java 21` `React` `TypeScript` `FastAPI` |
+| 📦 **SmartShelfX** | **B** | AI/ML project built during the Infosys Springboard 6.0 internship (Oct–Dec 2025) | `AI/ML` |
 
-## 📜 Achievements Unlocked
+## 🏅 TITLES & ACHIEVEMENTS
 
-- 🏅 **Infosys Springboard 6.0**: completed AI/ML internship
-- 🛡️ **Cisco Networking Academy**: working toward Ethical Hacker certification
-- 🎯 **Currently grinding**: DSA, system design and product-company interview prep
+- 🥷 **Infosys Springboard 6.0 Survivor**: completed the AI/ML internship
+- 🛡️ **Cyber Trainee**: Cisco Networking Academy Ethical Hacker path in progress
+- 🔥 **Daily Grinder**: DSA, system design and interview prep, every day
 
-## 📊 Battle Stats
+## 📊 BATTLE STATS
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=REEGAN444&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6b9d&icon_color=8b5cf6&text_color=e6edf3" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REEGAN444&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6b9d&text_color=e6edf3" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=REEGAN444&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d4ff&icon_color=b388ff&text_color=e6edf3" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REEGAN444&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d4ff&text_color=e6edf3" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=REEGAN444&theme=radical&hide_border=true&background=0d1117&ring=ff6b9d&fire=ff6b9d&currStreakLabel=ff6b9d" alt="Streak"/>
+<img src="https://streak-stats.demolab.com?user=REEGAN444&theme=tokyonight&hide_border=true&background=0f0c29&ring=00d4ff&fire=b388ff&currStreakLabel=00d4ff" alt="Streak"/>
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=REEGAN444&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
 
 </div>
 
-## 🍥 Currently
+## 🔮 CURRENT QUESTS
 
-- 🔭 Building **InventoryAI Cloud**, my final-year project
-- 🌱 Sharpening DSA and system design
-- 💼 Open to **SDE internships and full-time roles**
-- 💬 Ask me about Spring Boot, React, FastAPI or AI routing
+- 🔭 **Main Quest:** Building **InventoryAI Cloud**, my final-year project
+- ⚔️ **Training Arc:** DSA and system design for product-company interviews
+- 💼 **Recruiting:** Open to **SDE internships and full-time roles**
+- 💬 **Ask me about:** Spring Boot, React, FastAPI and full-stack builds
 
-## 🌙 Daily Mantra
+## 🌑 HUNTER'S CREED
 
 <div align="center">
 
-> *"A lesson without pain is meaningless. That's because no one can gain without sacrificing something."*
-> **~ Fullmetal Alchemist**
+```
+ "Don't stop. Don't quit. Get stronger."
+ Every bug is a boss fight. Every commit is XP.
+ Today's me > Yesterday's me.
+```
 
-*Ship code. Fix bugs. Repeat. Go beyond.* 🚀
+**[ SYSTEM ]** *Daily Quest: Push 1 commit. Solve 1 problem. Learn 1 thing.* ✅
 
 <br/>
 
 <a href="https://github.com/REEGAN444">
-  <img src="https://github.com/REEGAN444.png?size=100" width="100" style="border-radius:50%" alt="Reegan"/>
+  <img src="https://github.com/REEGAN444.png?size=110" width="110" alt="Reegan"/>
 </a>
 
 <br/>
 
-**Thanks for stopping by, Nakama! 🌸**
+**ARISE. Let's build something legendary. ⚔️**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
